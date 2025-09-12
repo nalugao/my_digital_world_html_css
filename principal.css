@@ -13,7 +13,7 @@ p {
   background-color: rgb(246, 240, 245);
   justify-items: center;
 }
-.container3 {
+.container3, .container4 {
   background-color: #243799;
   justify-items: center;
   display: flex;
@@ -84,4 +84,8 @@ img {
 .box5 {
   grid-column: 2;
   grid-row: 2;
+}
+
+.box11, .box12, .box13, .box14{
+  color: white;
 }
