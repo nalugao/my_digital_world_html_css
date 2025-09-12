@@ -13,6 +13,12 @@ p {
   background-color: rgb(246, 240, 245);
   justify-items: center;
 }
+.container3 {
+  background-color: #243799;
+  justify-items: center;
+  display: flex;
+}
+
 #header {
   background-color: #eeaef6;
 }
@@ -43,7 +49,7 @@ img {
   margin: 10px;
 }
 
-.wrapper2 {
+.wrapper2, .wrapper3 {
   display: flex;
   border: 2px solid red;
   margin: 10px;
@@ -63,6 +69,7 @@ img {
   grid-column: 2;
   grid-row: 2;
 }
+
 
 .box1 .box2,
 .box3 {
